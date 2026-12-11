@@ -194,6 +194,10 @@ const roles: Role[] = [
     location: 'Des Moines, IA',
     entries: [
       {
+        period: '2026',
+        text: 'Used AI to research vulnerability scan findings, tested whether applications were exposed in local environments, and used automated tests and scans to verify fixes and remediate quickly.',
+      },
+      {
         period: 'Late 2026',
         text: 'Rewrote most of a client application’s state management and added automated tests to verify behavior through the rewrite.',
       },
