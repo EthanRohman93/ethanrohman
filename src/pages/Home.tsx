@@ -194,20 +194,9 @@ const roles: Role[] = [
     location: 'Des Moines, IA',
     entries: [
       {
-        period: '2026',
-        text: 'Used AI to research vulnerability scan findings, tested whether applications were exposed in local environments, and used automated tests and scans to verify fixes and remediate quickly.',
-      },
-      {
         period: 'Late 2026',
-        text: 'Rewrote most of a client application’s state management and added automated tests to verify behavior through the rewrite.',
-      },
-      {
-        period: 'Late 2026',
-        text: 'Set code quality and testing standards through review of approximately 90% of the code contributed by a six-person team.',
-      },
-      {
-        period: 'Late 2026',
-        text: 'Helped clients and teammates validate AI-generated suggestions against documentation, API contracts, and expected application behavior.',
+        client: 'John Deere',
+        text: 'Rewrote most of an application’s state management and expanded automated test coverage to verify behavior through the rewrite. Delivered database, API, and AWS Lambda changes, monitored service-level metrics and alerts in Datadog, and set expectations for code quality and testing through reviews on a six-person team. Used AI to research vulnerability findings, checked exposure in local environments, and verified fixes with automated tests and follow-up scans.',
       },
       {
         period: 'Mid 2026',
