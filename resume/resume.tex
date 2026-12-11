@@ -38,11 +38,6 @@
   \par\vspace{2pt}%
 }
 
-% ---------- client sub-heading ----------
-\newcommand{\client}[1]{%
-  \vspace{3pt}\noindent\textbf{#1}\par\vspace{0pt}%
-}
-
 \begin{document}
 
 % ================= header =================
@@ -58,16 +53,12 @@
 
 % ================= summary =================
 \section{Summary}
-I am a senior full-stack software developer with four years of experience, currently
-consulting through QCI for John Deere on their operations center application and
-for the Michigan Health Association on a management web application serving
-hospitals and health systems. The expertise I contribute is on the backend:
-building APIs, data models, and the infrastructure underneath them. My
-approach starts with the documentation and API contracts of the systems I am
-building on rather than assumptions, and I carry that same discipline into
-REST APIs built in Spring Boot and Node.js, React and TypeScript front ends,
-and Terraform-managed AWS infrastructure, producing code that is explicit
-about its constraints, well-tested, and easy to maintain.
+Senior full-stack developer with four years of software and data science
+experience, including consulting for John Deere and Michigan Health Association.
+I modernize legacy applications so teams can change them with confidence, using
+automated tests, code review, and Datadog monitoring. I build REST APIs and
+Terraform-managed AWS infrastructure, and bring hands-on experience with
+Python-based machine learning and reviewing AI-assisted engineering work.
 
 % ================= experience =================
 \section{Experience}
@@ -75,24 +66,30 @@ about its constraints, well-tested, and easy to maintain.
 \entry{QCI (Quality Consulting Inc.)}{Des Moines, IA}
       {Senior Full Stack Developer}{July 2024 -- Current}
 
-\noindent Consulting for two clients, working full stack across AWS,
-Terraform-managed infrastructure, and CI/CD.
+\noindent Modernize legacy client applications through dependency upgrades,
+automated testing, and rewrites. Manage client infrastructure with AWS,
+Terraform, and CI/CD.
 
 \begin{itemize}
-  \item \textbf{Mid 2026 -- Current:}
+  \item \textbf{Late 2026:}
+    \begin{itemize}
+      \item Rewrote most of a client application's state management and added
+        automated tests to verify behavior through the rewrite.
+      \item Set code quality and testing standards through review of
+        approximately 90\% of the code contributed by a six-person team.
+      \item Helped clients and teammates validate AI-generated suggestions
+        against documentation, API contracts, and expected application behavior.
+    \end{itemize}
+  \item \textbf{Mid 2026:}
     \begin{itemize}
       \item \textbf{John Deere:} Delivered front-end feature work and state
         management for a new React and TypeScript data-entry-heavy application;
         extended the same Spring Boot API with S3 file management and additional
         database features.
-      \item \textbf{Michigan Health Association:} Took an expanded role, beyond
-        the earlier support work, rewriting the legacy ASP.NET application in
-        Blazor with C\# and Razor components. The rewrite was initially scoped to
-        evaluate the viability of AI-assisted development on a
-        business-logic-heavy codebase, with the team later shifting to applying
-        AI selectively as needed. Because framework knowledge was expected to
-        come from AI assistance, the usual upfront ramp-up on libraries and
-        frameworks was not carried out beforehand.
+      \item \textbf{Michigan Health Association:} Helped rewrite a legacy
+        ASP.NET application in Blazor with C\# and Razor. Evaluated AI-assisted
+        development on a codebase with complex business rules; the team
+        shifted to using AI selectively.
     \end{itemize}
   \item \textbf{Early 2026:}
     \begin{itemize}
@@ -103,9 +100,9 @@ Terraform-managed infrastructure, and CI/CD.
         application by fixing bugs and delivering enhancements to the
         existing system.
     \end{itemize}
-  \item \textbf{Late 2025 (John Deere):} Continued front-end feature work,
-    including major library upgrades; continued to manage infrastructure with
-    Terraform; expanded database and API usage to support data validation.
+  \item \textbf{Late 2025 (John Deere):} Upgraded major front-end libraries,
+    managed infrastructure with Terraform, and expanded data validation
+    through the API and database.
   \item \textbf{Mid 2025 (John Deere):} Built a Spring Boot REST API from
     scratch, managing AWS services including DynamoDB, RDS, and SQS; set up full
     testing along with Datadog metrics and visibility.
@@ -136,15 +133,18 @@ Terraform-managed infrastructure, and CI/CD.
 % ================= skills =================
 \section{Skills}
 \begin{itemize}
-  \item \textbf{Back End:} Spring Boot, Node.js, .NET, Hapi.js, FastAPI, Django
+  \item \textbf{AI \& Data:} Python, SQL, Pandas, PySpark, sentence transformers,
+    MLflow, Elasticsearch
+  \item \textbf{Back End:} REST APIs, Spring Boot, Node.js, .NET, Hapi.js,
+    FastAPI, Django
   \item \textbf{Front End:} React, Redux, Next.js, TypeScript, JavaScript,
     Blazor, CSS, Sass, Tailwind, HTML
   \item \textbf{Data:} PostgreSQL, AWS Aurora PostgreSQL, DynamoDB, MongoDB,
-    Elasticsearch, Flyway
+    Flyway
   \item \textbf{Infrastructure \& CI/CD:} Terraform, AWS (IAM, EC2/ECS, S3, SQS,
     RDS, DynamoDB, networking), Docker, AWS CLI, GitHub Actions, Jenkins, Bash
-  \item \textbf{Testing \& Tools:} Playwright (end-to-end and integration),
-    Vite, Jest, JUnit, Pytest, Neovim, Tmux, Git
+  \item \textbf{Testing \& Observability:} Playwright (end-to-end and
+    integration), Jest, JUnit, Pytest, Datadog
   \item \textbf{Side Work:} Finance web application (PostgreSQL, Django,
     Next.js); hot-reloading LaTeX-to-PDF build pipeline; low-level languages
     (Zig, C, Rust)

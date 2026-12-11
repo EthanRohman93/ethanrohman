@@ -194,14 +194,26 @@ const roles: Role[] = [
     location: 'Des Moines, IA',
     entries: [
       {
-        period: 'Mid 2026 — Current',
+        period: 'Late 2026',
+        text: 'Rewrote most of a client application’s state management and added automated tests to verify behavior through the rewrite.',
+      },
+      {
+        period: 'Late 2026',
+        text: 'Set code quality and testing standards through review of approximately 90% of the code contributed by a six-person team.',
+      },
+      {
+        period: 'Late 2026',
+        text: 'Helped clients and teammates validate AI-generated suggestions against documentation, API contracts, and expected application behavior.',
+      },
+      {
+        period: 'Mid 2026',
         client: 'John Deere',
         text: 'Delivered front-end feature work and state management for a new React and TypeScript data-entry-heavy application; extended the same Spring Boot API with S3 file management and additional database features.',
       },
       {
-        period: 'Mid 2026 — Current',
+        period: 'Mid 2026',
         client: 'Michigan Health Association',
-        text: 'Took on an expanded role rewriting the legacy ASP.NET application in Blazor with C# and Razor components, initially scoped to evaluate AI-assisted development on a business-logic-heavy codebase before the team shifted to applying AI more selectively; skipped the usual upfront framework ramp-up since that knowledge was expected to come through AI assistance instead.',
+        text: 'Helped rewrite a legacy ASP.NET application in Blazor with C# and Razor. Evaluated AI-assisted development on a codebase with complex business rules; the team shifted to using AI selectively.',
       },
       {
         period: 'Early 2026',
